@@ -1,2 +1,2 @@
-**Recipes**
-* [[Recipes]]
+**[[Recipes]]**
+* [[First recipe…]]
