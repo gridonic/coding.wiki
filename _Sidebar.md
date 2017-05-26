@@ -1,2 +1,4 @@
+**🏡 [[Home]]**
+
 **[[Recipes]]**
 * [[First recipe…]]
