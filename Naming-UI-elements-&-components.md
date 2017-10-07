@@ -3,3 +3,7 @@ Let's face it: naming "things" in code is hard. In fact, it is one of the hardes
 Harry from [csswizardry](csswizardry.com) summarizes it nicely as follows:
 
 > The short version is that we should write classes that are useful for developers; classes that are highly reusable, that don’t couple themselves to specific types of content, and classes that describe the _styling_’s function rather than the _content_’s function.
+
+## Useful Links
+
+- https://github.com/ingvijonasson/ui-names
