@@ -6,4 +6,6 @@ Harry from [csswizardry](csswizardry.com) summarizes it nicely as follows:
 
 ## Useful Links
 
+You're stuck on naming and would like to get some inspiration? Below is a list of useful links that might get your started.
+
 - https://github.com/ingvijonasson/ui-names
