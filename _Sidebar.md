@@ -1,4 +1,7 @@
 **🏡 [[Home]]**
 
 **[[Recipes]]**
-* [[First recipe…]]
+
+- [Naming UI elements & components](Naming-UI-elements-&-components)
+
+[[Add recipe…]]
